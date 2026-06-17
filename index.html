@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Свадьба Айдара & Алины</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="photos/photo-couple-mountains.png" alt="Молодожёны в горах" class="hero__img" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__pre">мы женимся</p>
+      <h1 class="hero__names">Айдар<span>&</span>Алина</h1>
+      <p class="hero__date">19 июля 2026</p>
+      <a href="#details" class="hero__btn">Подробнее</a>
+    </div>
+    <div class="scroll-hint">↓</div>
+  </section>
+
+  <!-- DRESS CODE -->
+  <section class="dresscode">
+    <p class="label">дресс-код</p>
+    <h2>В чём прийти</h2>
+    <p class="dresscode__sub">Мы будем рады, если вы поддержите нашу цветовую палитру</p>
+    <div class="dresscode__palette">
+      <div class="swatch" style="background:#f5f0eb;"></div>
+      <div class="swatch" style="background:#e8d5c4;"></div>
+      <div class="swatch" style="background:#c9b99a;"></div>
+      <div class="swatch" style="background:#8b7d6b;"></div>
+      <div class="swatch" style="background:#5c4f42;"></div>
+    </div>
+    <div class="dresscode__guide">
+      <p><em>Мужчинам</em> — костюм или смокинг в бежевых, серых, коричневых тонах. Белая рубашка приветствуется.</p>
+      <p><em>Женщинам</em> — вечернее или коктейльное платье пастельных оттенков. Белый цвет просьба оставить невесте.</p>
+    </div>
+  </section>
+
+  <!-- DETAILS -->
+  <section class="details" id="details">
+    <div class="details__bg">
+      <img src="photos/photo-rings-ceremony.png" alt="Обмен кольцами" class="details__img" />
+      <div class="details__overlay"></div>
+    </div>
+    <div class="details__row">
+      <div class="details__item">
+        <span class="details__label">дата</span>
+        <span class="details__value">19 июля 2026</span>
+        <span class="details__sub">воскресенье</span>
+      </div>
+      <div class="details__divider"></div>
+      <div class="details__item">
+        <span class="details__label">время</span>
+        <span class="details__value">15:00</span>
+        <span class="details__sub">сбор гостей с 14:00</span>
+      </div>
+      <div class="details__divider"></div>
+      <div class="details__item">
+        <span class="details__label">место</span>
+        <span class="details__value">Белый сад</span>
+        <span class="details__sub">Казань, ул. Лебяжья, 12</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAM -->
+  <section class="program">
+    <p class="label">программа вечера</p>
+    <h2>Расписание</h2>
+    <ul class="timeline">
+      <li><span class="time">14:00</span><span class="event">Встреча гостей, фуршет</span></li>
+      <li><span class="time">15:00</span><span class="event">Выездная церемония бракосочетания</span></li>
+      <li><span class="time">16:00</span><span class="event">Торжественный банкет</span></li>
+      <li><span class="time">18:00</span><span class="event">Первый танец молодожёнов</span></li>
+      <li><span class="time">19:00</span><span class="event">Развлекательная программа</span></li>
+      <li><span class="time">22:00</span><span class="event">Торжественный торт</span></li>
+      <li><span class="time">23:00</span><span class="event">Танцы до утра</span></li>
+    </ul>
+  </section>
+
+  <!-- COUNTDOWN -->
+  <section class="countdown">
+    <div class="countdown__bg">
+      <img src="photos/photo-rings-box.png" alt="Обручальные кольца" class="countdown__img" />
+      <div class="countdown__overlay"></div>
+    </div>
+    <div class="countdown__content">
+      <p class="label label--light">до свадьбы осталось</p>
+      <div class="timer" id="timer">
+        <div class="timer__block">
+          <span class="timer__num" id="days">00</span>
+          <span class="timer__label">дней</span>
+        </div>
+        <div class="timer__sep">:</div>
+        <div class="timer__block">
+          <span class="timer__num" id="hours">00</span>
+          <span class="timer__label">часов</span>
+        </div>
+        <div class="timer__sep">:</div>
+        <div class="timer__block">
+          <span class="timer__num" id="minutes">00</span>
+          <span class="timer__label">минут</span>
+        </div>
+        <div class="timer__sep">:</div>
+        <div class="timer__block">
+          <span class="timer__num" id="seconds">00</span>
+          <span class="timer__label">секунд</span>
+        </div>
+      </div>
+      <p class="countdown__msg" id="countdown-msg"></p>
+      <p class="countdown__love">С любовью, Айдар & Алина ♡</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
